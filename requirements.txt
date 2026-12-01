@@ -8,7 +8,7 @@ click-didyoumean==0.0.3
 click-plugins==1.1.1
 click-repl==0.1.6
 dnspython==1.16.0
-docxtpl==0.5.17
+docform==1.0.2
 eventlet==0.24.1
 Flask==1.1.2
 Flask-APScheduler==1.11.0

@@ -2,7 +2,7 @@ import os
 
 import xlsxwriter
 from docx.shared import Mm
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from flask import current_app
 from reportlab.lib.colors import HexColor
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
